@@ -1,2 +1,2 @@
 # Resume-Optimizer
-Tool that optimizes resume based on the job description.
+A tool that optimizes resume based on the job description.
